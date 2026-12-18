@@ -4,7 +4,7 @@
 
 This project is a test automation portfolio developed using **Playwright** and **JavaScript**.
 
-The goal is to demonstrate practical experience in web application testing, including test automation, reusable test helpers, and structured test organization.
+The goal is to demonstrate practical experience in web application testing, includingig test automation, reusable test helpers, and structured test organization.
 
 Tests are performed against the public demo application [Practice Software Testing](https://practicesoftwaretesting.com/).
 

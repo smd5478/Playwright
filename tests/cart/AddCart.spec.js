@@ -1,6 +1,6 @@
 import { test, expect } from '@playwright/test';
 import { login } from '../../helpers/login';
-import { registerUser, generateRandomEmail } from '../../RegisterHelper';
+import { registerUser, generateRandomEmail } from '../../helpers/RegisterHelper.js';
 
 //Without Login
 test('Add to Cart and Checkout as Guest', async ({ page }) => {

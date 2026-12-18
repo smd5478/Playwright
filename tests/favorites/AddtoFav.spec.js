@@ -1,6 +1,6 @@
 import { test, expect } from '@playwright/test';
 import { login } from '../../helpers/login.js';
-import { registerUser, generateRandomEmail } from '../../RegisterHelper.js';
+import { registerUser, generateRandomEmail } from '../../helpers/RegisterHelper.js';
 
 //Without login
 test('Add to favorites without login', async ({ page }) => {
